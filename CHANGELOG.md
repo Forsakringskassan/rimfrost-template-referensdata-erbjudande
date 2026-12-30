@@ -2,6 +2,14 @@
 
 Changelog of rimfrost-template-referensdata-erbjudande.
 
+## 1.1.2 (2026-12-30)
+
+### Bug Fixes
+
+-  bump rimfrost-framework-referensdata-interface to 1.2.0 ([5a77c](https://github.com/Forsakringskassan/rimfrost-template-referensdata-erbjudande/commit/5a77c201e50444d) Ulf Slunga)  
+
+## rimfrost-1_3 (2026-11-19)
+
 ## 1.1.1 (2026-11-19)
 
 ### Bug Fixes
